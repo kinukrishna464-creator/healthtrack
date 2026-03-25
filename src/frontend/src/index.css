@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Background: #F5F7F9 light gray */
+    --background: 0.968 0.006 220;
+    /* Foreground: #111827 */
+    --foreground: 0.155 0.018 265;
+    /* Card: #FFFFFF */
+    --card: 1 0 0;
+    --card-foreground: 0.155 0.018 265;
+    --popover: 1 0 0;
+    --popover-foreground: 0.155 0.018 265;
+    /* Primary: #3F7F9A teal-blue */
+    --primary: 0.54 0.08 215;
+    --primary-foreground: 1 0 0;
+    /* Secondary */
+    --secondary: 0.94 0.01 220;
+    --secondary-foreground: 0.155 0.018 265;
+    /* Muted */
+    --muted: 0.94 0.01 220;
+    /* Muted foreground: #6B7280 */
+    --muted-foreground: 0.52 0.01 270;
+    /* Accent teal: #2FB7A6 */
+    --accent: 0.67 0.1 185;
+    --accent-foreground: 1 0 0;
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+    /* Border: #E5E7EB */
+    --border: 0.92 0.004 264;
+    --input: 0.92 0.004 264;
+    --ring: 0.54 0.08 215;
+    /* Charts */
+    --chart-1: 0.54 0.08 215;
+    --chart-2: 0.67 0.1 185;
+    --chart-3: 0.58 0.22 285;
+    --chart-4: 0.75 0.16 70;
+    --chart-5: 0.65 0.18 30;
+    /* Sidebar */
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.155 0.018 265;
+    --sidebar-primary: 0.54 0.08 215;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.01 220;
+    --sidebar-accent-foreground: 0.155 0.018 265;
+    --sidebar-border: 0.92 0.004 264;
+    --sidebar-ring: 0.54 0.08 215;
+    /* Custom tokens */
+    /* Teal: #2FB7A6 */
+    --teal: 0.67 0.1 185;
+    --teal-light: 0.93 0.04 185;
+    /* Blue accent: #4A90B8 */
+    --blue-accent: 0.6 0.09 225;
+    --blue-light: 0.93 0.04 225;
+    /* Purple */
+    --purple: 0.58 0.22 285;
+    --purple-light: 0.93 0.06 285;
+    /* Orange */
+    --orange: 0.71 0.16 45;
+    --orange-light: 0.96 0.05 70;
+    /* Aqua page bg gradient start #D8EEF0 */
+    --aqua-bg: 0.93 0.025 205;
+    /* Green for goals */
+    --green: 0.68 0.16 145;
+    --green-light: 0.93 0.06 145;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+}
